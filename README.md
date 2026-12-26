@@ -42,6 +42,13 @@ For collecting per-test coverage, see [docs/TESTING.md](docs/TESTING.md) for Vit
 
 ## CLI
 
+Run it from a clone of this repository:
+
+```sh
+npm ci && npm run build
+node dist/bin.js --diff changes.patch --coverage coverage-map.json
+```
+
 ```bash
 node cli.js --diff changes.patch --coverage coverage-map.json --format markdown
 ```
